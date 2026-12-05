@@ -1,0 +1,12 @@
+<Project>
+
+  <!-- Build settings shared by every project in the solution.
+       Individual .csproj files only declare what is unique to them. -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AnalysisLevel>latest</AnalysisLevel>
+  </PropertyGroup>
+
+</Project>

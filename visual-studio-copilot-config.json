@@ -1,0 +1,15 @@
+{
+  "github.copilot.chat.mcp": {
+    "enabled": true,
+    "servers": {
+      "DevEnv-tools": {
+        "cmd": "DevEnv.CommandLib.MCP.Server\\bin\\Debug\\net11.0\\DevEnv.CommandLib.MCP.Server.exe",
+        "args": [],
+        "environment": {
+          "DOTNET_CLI_UI_LANGUAGE": "en",
+          "DOTNET_NOLOGO": "true"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ConsoleREPLApp": {
+      "commandName": "Project",
+      //"commandLineArgs": "cleanup"
+    }
+  }
+}

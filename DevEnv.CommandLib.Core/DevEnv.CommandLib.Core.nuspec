@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+    <metadata>
+        <id>DevEnv.CommandLib.Core</id>
+        <version>$packageVersion$</version>
+        <authors>Dineshbabu Sengottian | dineshinet</authors>
+        <description>Platform-independent .NET Standard library for defining, executing, and composing application thread safe commands with Asynchronous Programming Model (APM). It provides command contracts and lifecycle primitives without tying command implementations to a particular console, REPL, UI, or service.</description>
+        <tags>commands command-pattern developer-tools repl automation netstandard</tags>
+        <readme>README.md</readme>
+        <license type="file">LICENSE.txt</license>
+        <dependencies>
+            <group targetFramework=".NETStandard2.0">
+                <dependency id="Microsoft.Bcl.AsyncInterfaces" version="[11.0.0]" />
+                <dependency id="Microsoft.Extensions.Logging.Abstractions" version="[11.0.0]" />
+            </group>
+        </dependencies>
+    </metadata>
+    <files>
+        <file src="bin/$configuration$/netstandard2.0/DevEnv.CommandLib.Core.dll" target="lib/netstandard2.0" />
+        <file src="README.md" target="README.md" />
+        <file src="LICENSE.txt" target="LICENSE.txt" />
+    </files>
+</package>
