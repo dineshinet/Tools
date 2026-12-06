@@ -1,0 +1,7 @@
+/.vs
+/DevEnv.CommandLib.MCP.Server/obj
+/DevEnv.CommandLib.Tests/obj
+/DevEnv.CommandLib/obj
+/ConsoleREPLApp.Tests/obj
+/DeleteOutputDirectories/obj
+/DevEnv.CommandLib.Core.Tests/obj
