@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="$(SolutionDir)Build.TargetFrameworks.proj" Condition="Exists('$(SolutionDir)Build.TargetFrameworks.proj')" />
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <PackageId>DevEnv.CommandLib</PackageId>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <PackageVersion Condition="'$(PackageVersion)' == ''">$(VersionPrefix)</PackageVersion>
+    <Authors>Dineshbabu Sengottian</Authors>
+    <Description>File cleanup and SQL script execution command integrations for DevEnv.CommandLib.Core targeting .NET 11.</Description>
+    <PackageTags>developer-tools;file-cleanup;sql;automation;commands</PackageTags>
+    <NuspecFile>$(MSBuildProjectDirectory)/DevEnv.CommandLib.nuspec</NuspecFile>
+    <NuspecBasePath>$(MSBuildProjectDirectory)</NuspecBasePath>
+    <NuspecProperties>configuration=$(Configuration);packageVersion=$(PackageVersion);coreVersion=$(PackageVersion)</NuspecProperties>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DevEnv.CommandLib.Core\DevEnv.CommandLib.Core.csproj" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+    <PackageReference Include="Microsoft.SqlServer.SqlManagementObjects" Version="181.38.1" />
+  </ItemGroup>
+
+</Project>

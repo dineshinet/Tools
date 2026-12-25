@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "DevEnv.CommandLib.MCP.Server\\DevEnv.CommandLib.MCP.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ConsoleREPLApp\\ConsoleREPLApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

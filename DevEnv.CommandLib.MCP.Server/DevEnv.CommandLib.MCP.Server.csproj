@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="$(SolutionDir)Build.TargetFrameworks.proj" Condition="Exists('$(SolutionDir)Build.TargetFrameworks.proj')" />
+
+  <!-- TargetFramework/Nullable/etc. come from Directory.Build.props -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>DevEnv.CommandLib.MCP.Server</AssemblyName>
+    <RootNamespace>DevEnv.CommandLib.MCP.Server</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>    
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.EventLog" Version="11.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DevEnv.CommandLib\DevEnv.CommandLib.csproj" />
+  </ItemGroup>
+
+</Project>

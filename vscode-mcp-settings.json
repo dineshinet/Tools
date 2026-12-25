@@ -1,0 +1,13 @@
+{
+  "mcp.servers": {
+    "odessa-dev-tools": {
+      "cmd": "DevEnv.CommandLib.MCP.Server\\bin\\Debug\\net11.0\\DevEnv.CommandLib.MCP.Server.exe",
+      "args": [],
+      "env": {
+        "DOTNET_CLI_UI_LANGUAGE": "en",
+        "DOTNET_NOLOGO": "true"
+      }
+    }
+  },
+  "github.copilot.chat.mcp.enabled": true
+}

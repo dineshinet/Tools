@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <PackageId>DevEnv.CommandLib.Core</PackageId>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <PackageVersion Condition="'$(PackageVersion)' == ''">$(VersionPrefix)</PackageVersion>
+    <Authors>Dineshbabu Sengottian</Authors>
+    <Description>Platform-independent .NET Standard library for defining, executing, and composing application thread safe commands with Asynchronous Programming Model (APM). It provides command contracts and lifecycle primitives without tying command implementations to a particular console, REPL, UI, or service.</Description>
+    <PackageTags>commands;command-pattern;developer-tools;repl;automation;netstandard</PackageTags>
+    <NuspecFile>$(MSBuildProjectDirectory)/DevEnv.CommandLib.Core.nuspec</NuspecFile>
+    <NuspecBasePath>$(MSBuildProjectDirectory)</NuspecBasePath>
+    <NuspecProperties>configuration=$(Configuration);packageVersion=$(PackageVersion)</NuspecProperties>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <ApplicationIcon>Assets\CommandLib.Core.ico</ApplicationIcon>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>$(MSBuildProjectDirectory)/DevEnv.CommandLib.Core.snk</AssemblyOriginatorKeyFile>
+    <Title>DevEnv.CommandLib.Core</Title>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>CommandLib.Core.png</PackageIcon>
+    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="Assets\CommandLib.Core.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
+    <PackageReference Include="IsExternalInit" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Assets\CommandLib.Core.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="LICENSE.txt">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="LICENSE">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+</Project>
